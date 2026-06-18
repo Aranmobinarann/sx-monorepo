@@ -17,7 +17,7 @@
   },
   "prettier": "@snapshot-labs/prettier-config",
   "dependencies": {
-    "@apollo/server": "^4.2.2",
+    "@apollo/server": "^5.5.1",
     "@ethersproject/abi": "^5.7.0",
     "@ethersproject/address": "^5.6.1",
     "@ethersproject/bignumber": "^5.6.1",
@@ -45,6 +45,6 @@
     "prettier": "^3.1.0",
     "ts-node": "^10.9.1",
     "typescript": "^5.5.4",
-    "vitest": "^1.2.2"
+    "vitest": "^4.1.8"
   }
 }
